@@ -67,3 +67,29 @@ $$
 > **Year**:: {{ zt.date | date: "%Y" }}
 {% endraw %}
 ```
+
+### Example: paper tagged `stats`
+
+In Zotero, add the tag `stats` to a paper. Its generated Obsidian note will include a **Method** callout and a **Key formulas** section, like this:
+
+> [!Method] Method
+> **Model / approach**:: Linear regression
+> **Key assumptions**:: Linearity, independent errors, constant variance
+> **Compared against**:: Logistic regression
+> **Software**:: R
+
+## Key formulas
+
+$$
+y_i = \beta_0 + \beta_1 x_i + \epsilon_i
+$$
+
+**Notation:**
+
+- $y_i$: outcome for observation $i$
+- $x_i$: predictor for observation $i$
+- $\beta_0$: intercept
+- $\beta_1$: regression coefficient
+- $\epsilon_i$: error term
+
+The actual method fields and equations depend on the paper. The example illustrates the structure; the template does not fill in these statistical details automatically.
