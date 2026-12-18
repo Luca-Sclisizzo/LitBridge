@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" width="900" height="640" font-family="-apple-system, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <rect width="900" height="640" fill="#ffffff"/>
+  <text x="450" y="30" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a">Zotero + Obsidian + Nutstore: architecture</text>
+
+  <!-- zotero.org -->
+  <rect x="40" y="55" width="220" height="50" rx="10" fill="#f1f5f9" stroke="#94a3b8"/>
+  <text x="150" y="85" text-anchor="middle" font-size="14" fill="#0f172a">zotero.org account</text>
+  <line x1="150" y1="105" x2="150" y2="148" stroke="#475569" stroke-width="2" marker-end="url(#arr)" marker-start="url(#arr)"/>
+  <text x="162" y="132" font-size="12" fill="#475569">metadata sync</text>
+
+  <!-- Zotero -->
+  <rect x="40" y="150" width="220" height="110" rx="12" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+  <text x="150" y="185" text-anchor="middle" font-size="18" font-weight="700" fill="#7f1d1d">Zotero</text>
+  <text x="150" y="210" text-anchor="middle" font-size="13" fill="#7f1d1d">PDFs, metadata,</text>
+  <text x="150" y="228" text-anchor="middle" font-size="13" fill="#7f1d1d">tags, annotations</text>
+
+  <!-- Obsidian -->
+  <rect x="640" y="150" width="220" height="110" rx="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <text x="750" y="185" text-anchor="middle" font-size="18" font-weight="700" fill="#4c1d95">Obsidian</text>
+  <text x="750" y="210" text-anchor="middle" font-size="13" fill="#4c1d95">vault of Markdown</text>
+  <text x="750" y="228" text-anchor="middle" font-size="13" fill="#4c1d95">reading notes</text>
+
+  <!-- ZotLit -->
+  <line x1="262" y1="205" x2="638" y2="205" stroke="#475569" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="450" y="195" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">ZotLit</text>
+  <text x="450" y="226" text-anchor="middle" font-size="12" fill="#475569">notes + annotations → vault</text>
+
+  <!-- Nutstore container -->
+  <rect x="40" y="320" width="820" height="215" rx="16" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="60" y="348" font-size="16" font-weight="700" fill="#1e3a8a">Nutstore (坚果云), WebDAV: dav.jianguoyun.com</text>
+
+  <!-- zotero folder -->
+  <rect x="70" y="370" width="190" height="140" rx="10" fill="#ffffff" stroke="#2563eb"/>
+  <text x="165" y="400" text-anchor="middle" font-size="14" font-weight="700" fill="#1e3a8a">zotero/</text>
+  <text x="165" y="425" text-anchor="middle" font-size="12" fill="#334155">attachments (PDFs)</text>
+  <text x="165" y="443" text-anchor="middle" font-size="12" fill="#334155">raw storage,</text>
+  <text x="165" y="461" text-anchor="middle" font-size="12" fill="#334155">not browsed by hand</text>
+
+  <!-- vault folder -->
+  <rect x="300" y="370" width="540" height="140" rx="10" fill="#ffffff" stroke="#2563eb"/>
+  <text x="318" y="392" font-size="14" font-weight="700" fill="#1e3a8a">obsidian-vault/</text>
+
+  <!-- sandbox -->
+  <rect x="318" y="402" width="330" height="96" rx="10" fill="#ecfdf5" stroke="#16a34a" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="330" y="420" font-size="12" font-weight="700" fill="#166534">SANDBOX (visible to the AI)</text>
+  <rect x="334" y="432" width="140" height="48" rx="8" fill="#ffffff" stroke="#16a34a"/>
+  <text x="404" y="452" text-anchor="middle" font-size="13" fill="#14532d">literature/</text>
+  <text x="404" y="469" text-anchor="middle" font-size="11" fill="#166534">ZotLit notes</text>
+  <rect x="490" y="432" width="144" height="48" rx="8" fill="#ffffff" stroke="#16a34a"/>
+  <text x="562" y="452" text-anchor="middle" font-size="13" fill="#14532d">projects/</text>
+  <text x="562" y="469" text-anchor="middle" font-size="11" fill="#166534">working notes</text>
+
+  <!-- private -->
+  <rect x="668" y="420" width="156" height="68" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-dasharray="3 3"/>
+  <text x="746" y="448" text-anchor="middle" font-size="13" fill="#7f1d1d">private/</text>
+  <text x="746" y="466" text-anchor="middle" font-size="11" fill="#991b1b">outside the sandbox</text>
+
+  <!-- Zotero → zotero/ -->
+  <line x1="150" y1="262" x2="150" y2="368" stroke="#475569" stroke-width="2" marker-end="url(#arr)" marker-start="url(#arr)"/>
+  <text x="162" y="300" font-size="12" fill="#475569">file sync</text>
+  <text x="162" y="316" font-size="12" fill="#475569">(WebDAV)</text>
+
+  <!-- Obsidian → vault -->
+  <line x1="750" y1="262" x2="750" y2="368" stroke="#475569" stroke-width="2" marker-end="url(#arr)" marker-start="url(#arr)"/>
+  <text x="762" y="300" font-size="12" fill="#475569">Nutstore Sync</text>
+  <text x="762" y="316" font-size="12" fill="#475569">plugin</text>
+
+  <!-- AI -->
+  <rect x="318" y="575" width="330" height="50" rx="12" fill="#fef9c3" stroke="#ca8a04" stroke-width="2"/>
+  <text x="483" y="598" text-anchor="middle" font-size="14" font-weight="700" fill="#713f12">Nutstore AI chatbot (DeepSeek)</text>
+  <text x="483" y="615" text-anchor="middle" font-size="11" fill="#713f12">search &amp; summarize notes, read-only</text>
+  <line x1="483" y1="573" x2="483" y2="500" stroke="#16a34a" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="495" y="556" font-size="12" fill="#166534">reads the sandbox only</text>
+</svg>
