@@ -13,7 +13,7 @@ I use the AI service built into **Nutstore**, which incorporates a chatbot power
 | Task | Tool |
 |------|------|
 | Finding notes and materials in the synced files | Nutstore's AI chatbot (DeepSeek) |
-| Reading and understanding a paper in depth | Human intelligence—the original, fully featured model |
+| Reading and understanding a paper in depth | Human intelligence - the original, fully featured model |
 | First-pass search inside the library | Zotero's built-in full-text search |
 
 ## The sandbox of the notes
