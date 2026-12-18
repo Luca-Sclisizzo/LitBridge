@@ -72,11 +72,12 @@ $$
 
 In Zotero, add the tag `stats` to a paper. Its generated Obsidian note will include a **Method** callout and a **Key formulas** section, like this:
 
-> [!Method] Method
-> **Model / approach**:: Linear regression
-> **Key assumptions**:: Linearity, independent errors, constant variance
-> **Compared against**:: Logistic regression
-> **Software**:: R
+> **Method**
+>
+> **Model / approach**::
+> **Key assumptions**::
+> **Compared against**::
+> **Software**::
 
 ## Key formulas
 
