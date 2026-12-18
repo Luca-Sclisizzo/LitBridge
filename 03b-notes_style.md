@@ -75,8 +75,11 @@ In Zotero, add the tag `stats` to a paper. Its generated Obsidian note will incl
 > **Method**
 >
 > **Model / approach**::
+>
 > **Key assumptions**::
+>
 > **Compared against**::
+>
 > **Software**::
 
 ## Key formulas
