@@ -18,6 +18,10 @@ An Obsidian vault is just a folder of Markdown files. It is synced with the comm
 3. Choose the **remote folder** that holds the vault, e.g. `obsidian-vault/`.
 4. Run a first manual sync and check that the files show up on Nutstore.
 
+## Related guide
+
+For a consistent format for your literature notes, see the [Obsidian Notes Style guide](03b-notes_style.md).
+
 ## Good practices
 
 - On a new device: create an **empty** vault, install the plugin, set the credentials and run the first sync by *downloading* from the remote.
