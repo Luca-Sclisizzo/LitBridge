@@ -28,7 +28,6 @@ Zotero keeps the papers, Obsidian keeps the notes, ZotLit moves notes and annota
 
 ## Environment
 
-- macOS
 - Zotero 7
 - Obsidian (desktop)
 - Nutstore (坚果云) account
