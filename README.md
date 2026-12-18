@@ -25,7 +25,6 @@ Zotero keeps the papers, Obsidian keeps the notes, ZotLit moves notes and annota
 3. [Obsidian](03-obsidian.md): vault and the Nutstore Sync plugin
 4. [ZotLit](04-zotlit.md): connecting Zotero to Obsidian
 5. [LLM](05-llm.md): search and categorization
-6. [Troubleshooting](06-troubleshooting.md)
 
 ## Environment
 
