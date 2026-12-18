@@ -42,10 +42,6 @@ How it works in practice:
 
 Files queried through a cloud AI service leave your machine. For unpublished or sensitive material (e.g. data from restricted-access cohorts), check the service's data policy first, or keep those notes outside the sandbox.
 
-## Alternative: fully local
-
-If you prefer nothing leaving your computer, a local setup works too: **Ollama** with an embedding model, plus an Obsidian semantic-search plugin such as *Smart Connections*.
-
 ## Categorization
 
 A simple, robust idea: use **Zotero tags and collections** as the main taxonomy and mirror it in the YAML properties of Obsidian notes, so search and filters work the same way in both.
